@@ -1,6 +1,6 @@
 ### Table of Contents
 * [[Home]]
-* Big Picture about 'How to Move Manipulator'
+* [[Big Picture about 'How to Move Manipulator']]
 * Quick Introduction to Robotics
   * [[Kinematics]]
   * [[Dynamics]]
