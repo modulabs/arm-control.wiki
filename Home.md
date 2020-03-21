@@ -1,5 +1,7 @@
 Welcome to the arm-control wiki!
 
-This tutorial introduces 6~7 dof manipulator control to you.
+This tutorial introduces manipulator control to you.
 
-It covers from pid control in joint space to model-based control.  
+It covers from independent joint pid control to model-based control using multi-body dynamics.
+
+All examples were tested through ros gazebo simulation.
